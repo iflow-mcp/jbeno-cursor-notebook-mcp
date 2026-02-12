@@ -3,7 +3,7 @@ requires = ["hatchling"]
 build-backend = "hatchling.build"
 
 [project]
-name = "cursor-notebook-mcp"
+name = "iflow-mcp_jbeno-cursor-notebook-mcp"
 version = "0.3.2"
 authors = [
   { name="Jim Beno", email="jim@jimbeno.net" },
